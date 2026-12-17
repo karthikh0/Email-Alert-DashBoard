@@ -1,0 +1,34 @@
+<div class="detail-wrapper">
+    <!-- <h2>{{severity | uppercase }} Alerts</h2> -->
+    <!-- <div class="alert-card" *ngFor="let a of selectedAlerts">
+        <h3>{{a.subject}}</h3>
+        <p>{{a.body}}</p>
+        <div class="time">{{a.date}}</div>
+    </div> -->
+    <table class="alert-table">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Alert Name</th>
+                <th>Problem</th>
+                <th>Severity</th>
+                <th></th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr *ngFor="let a of selectedAlerts; let i = index">
+                <td>{{i + 1}}</td>
+                <td>{{a.subject}}</td>
+                <td>{{a.body}}</td>
+                <td>
+                    <span class="sev-pill" [ngClass]="getSeverityClass(a.severity)">
+                        {{a.severity}}
+                    </span>
+                </td>
+                <td>{{a.date}}</td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>

@@ -1,0 +1,39 @@
+.details-wrapper{
+    padding: 20px;
+}
+
+.alert-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.alert-table th {
+    background: #f0f4f7;
+    padding: 10px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.alert-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e7e7e7;
+}
+
+.sev-pill {
+    padding: 4px 12px;
+    border-radius: 50px;
+    color: white;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.critical { background: #d32f2f; }
+.warning {background: #ef6c00; }
+.high {background: #c62828; }
+.medium {background: #fb8c00; }
+.low {background: #2e7d32; }
+.down {background: #263238; }

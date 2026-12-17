@@ -1,0 +1,19 @@
+<div class="dashboard-wrapper">
+    <h2 class="heading">Email Alert Dashboard</h2>
+    <div class="title-grid">
+        <div class="tile" *ngFor="let alert of emailAlertList" [ngClass]="alert[0].severity.toLowerCase()"
+            (click)="goToDetails(alert[0].severity)">
+            <div class="count">
+                {{alert.length}}
+            </div>
+            <div class="severity" [ngClass]="alert[0].severity">{{alert[0].severity}}</div>
+            <!-- <p class="description">{{alert[0].subject}}</p>
+            <div class="timestamp">{{alert[0].date}}</div> -->
+        </div>
+    </div>
+</div>
+
+<app-alert-detail *ngIf="showDetails" [severity]="selectedSeverity"
+    [alerts]="emailAlertList"
+    >
+</app-alert-detail>
